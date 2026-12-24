@@ -18,7 +18,7 @@ jobs:
       matrix:
         os:
           - macos-latest
-          - ubuntu-latest
+          - self-hosted
           - windows-latest
     runs-on: ${{ matrix.os }}
     steps:
